@@ -37,14 +37,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kambleprajwal31/accesbility-repo.git"
+    "url": "git+https://github.com/kambleprajwal31/accessibility-testing.git"
   },
   "author": "kambleprajwal31 <kambleprajwal31@gmail.com>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kambleprajwal31/accesbility-repo/issues"
+    "url": "https://github.com/kambleprajwal31/accessibility-testing/issues"
   },
-  "homepage": "https://github.com/kambleprajwal31/accesbility-repo#readme",
+  "homepage": "https://github.com/kambleprajwal31/accessibility-testing#readme",
   "devDependencies": {
     "@types/node": "^20.10.0",
     "playwright": "^1.40.0",
